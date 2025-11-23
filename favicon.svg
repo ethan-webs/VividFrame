@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff00ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="32" height="32" fill="#000000"/>
+  
+  <!-- Picture Frame -->
+  <rect x="4" y="6" width="24" height="20" fill="none" stroke="url(#gradient)" stroke-width="2" rx="2"/>
+  
+  <!-- Inner Frame -->
+  <rect x="6" y="8" width="20" height="16" fill="none" stroke="url(#gradient)" stroke-width="1" rx="1"/>
+  
+  <!-- V Letter -->
+  <path d="M16 10 L12 18 L14 18 L16 14 L18 18 L20 18 Z" fill="url(#gradient)"/>
+  
+  <!-- Corner Decorations -->
+  <circle cx="8" cy="10" r="1" fill="url(#gradient)"/>
+  <circle cx="24" cy="10" r="1" fill="url(#gradient)"/>
+  <circle cx="8" cy="22" r="1" fill="url(#gradient)"/>
+  <circle cx="24" cy="22" r="1" fill="url(#gradient)"/>
+</svg>
